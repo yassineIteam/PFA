@@ -1,0 +1,47 @@
+node_modules/
+
+# Local IDE / tool state
+.claude/
+.idea/
+
+# Python environments and caches
+.venv/
+.vendor/
+.pfa_vendor/
+__pycache__/
+*.pyc
+
+# Large local datasets
+data_jobs.csv
+cleaned_data_jobs.csv
+
+# Generated reports and figures
+jobs_data_profile.html
+fig1_job_roles.png
+fig2_top_countries.png
+fig3_remote_schedule.png
+fig4_salary_by_role.png
+fig5_monthly_trend.png
+fig6_top_skills.png
+PFA_summary.pdf
+data_missing_inspect.txt
+data_summary.txt
+data_summary2.txt
+data_summary3.txt
+
+# Generated model artifacts
+model_outputs/
+model_outputs_smoke/
+model_outputs_smoke2/
+model_outputs_smoke_demand/
+model_outputs_smoke_role/
+model_outputs_smoke_salary/
+
+# One-off local helper scripts
+_add_cells.py
+_patch_all.py
+generate_summary_pdf.py
+
+# Unused local package files
+package.json
+package-lock.json
